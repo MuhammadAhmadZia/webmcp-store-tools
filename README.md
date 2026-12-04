@@ -132,6 +132,17 @@ What it does not do: it cannot make agents choose your store, and it cannot meas
 
 MIT. Built by [Ahmad Zia](https://www.ahmadzia.com).
 
+<!-- ahmadzia-links -->
+## Guide, help and author
+
+- **Full guide with examples and FAQs:** [www.ahmadzia.com/tools/webmcp-store-tools](https://www.ahmadzia.com/tools/webmcp-store-tools)
+- **Background reading:** [WebMCP vs MCP for online stores](https://www.ahmadzia.com/blog/webmcp-vs-mcp-online-stores)
+- **All 30 free tools and agent skills:** [ahmadzia.com/tools](https://www.ahmadzia.com/tools) · [ahmadzia.com/skills](https://www.ahmadzia.com/skills)
+- **Want it set up, fixed or tuned for your store?** [Book a free call](https://www.ahmadzia.com/contact)
+
+Built by **[Ahmad Zia](https://www.ahmadzia.com)** (Muhammad Ahmad Zia), an AI consultant for ecommerce since 2020 and green AI researcher at the University of Lahore. [Research](https://www.ahmadzia.com/research) · [Google Scholar](https://scholar.google.com/citations?user=sqjdX2EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-3208-6246) · [LinkedIn](https://www.linkedin.com/in/muhammad-ahmadzia/) · [GitHub](https://github.com/MuhammadAhmadZia)
+<!-- /ahmadzia-links -->
+
 ## More AI search and agent readiness tools
 
 - [ai-ready-audit](https://github.com/MuhammadAhmadZia/ai-ready-audit): Check whether ChatGPT, Claude, Perplexity and Google AI can find and cite your site
