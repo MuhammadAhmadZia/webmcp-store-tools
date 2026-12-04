@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head>
+<meta http-equiv="origin-trial" content="TOKEN_PLACEHOLDER">
+<title>Example store</title>
+</head><body>
+<form action="/search" method="get" toolname="search_products" tooldescription="Searches the catalog by keywords and shows matching products.">
+  <input name="q" type="search" maxlength="100" toolparamdescription="Keywords, e.g. linen shirt">
+  <button type="submit">Search</button>
+</form>
+<form action="/checkout" method="post" toolname="place_order" tooldescription="Places the order with the saved card." toolautosubmit>
+  <input name="card_number" type="text">
+  <input name="note">
+</form>
+</body></html>

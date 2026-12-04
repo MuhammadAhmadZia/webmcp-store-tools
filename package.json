@@ -1,0 +1,57 @@
+{
+  "name": "webmcp-store-tools",
+  "version": "0.1.0",
+  "description": "Safe WebMCP tools for Shopify and WooCommerce stores (search, product details, policies, cart, checkout link) that AI agents in the browser can call, plus a checker that lints WebMCP tools, declarative forms, origin-trial tokens and Permissions-Policy.",
+  "type": "module",
+  "bin": {
+    "webmcp-store-tools": "bin/webmcp-store-tools.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./auto": "./src/auto.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-force-exit test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@w3c/webmcp-polyfill": "^0.2.1",
+    "jsdom": "^25.0.1"
+  },
+  "keywords": [
+    "webmcp",
+    "model-context-protocol",
+    "mcp",
+    "ai-agents",
+    "agentic-commerce",
+    "shopify",
+    "woocommerce",
+    "browser-agent",
+    "gemini-in-chrome",
+    "origin-trial",
+    "ecommerce",
+    "ai-shopping",
+    "tool-calling"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/webmcp-store-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/webmcp-store-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/webmcp-store-tools/issues"
+  }
+}
